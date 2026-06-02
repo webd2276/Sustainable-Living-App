@@ -1,0 +1,51 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function owns(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    match /users/{userId} {
+      allow read, update, delete: if owns(userId);
+      allow create: if owns(userId);
+
+      match /carbonEntries/{entryId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /wasteEntries/{entryId} {
+        allow read, write: if owns(userId);
+      }
+
+      match /savedProducts/{productId} {
+        allow read, write: if owns(userId);
+      }
+    }
+
+    match /communityPosts/{postId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.authorId == request.auth.uid
+        && request.resource.data.text is string
+        && request.resource.data.text.size() <= 2000;
+      allow update, delete: if signedIn()
+        && resource.data.authorId == request.auth.uid;
+    }
+
+    match /reports/{reportId} {
+      allow create: if signedIn()
+        && request.resource.data.reporterId == request.auth.uid;
+      allow read, update, delete: if false;
+    }
+
+    match /content/{contentId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}

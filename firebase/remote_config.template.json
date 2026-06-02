@@ -1,0 +1,16 @@
+{
+  "parameters": {
+    "carbon_monthly_target_kg": {
+      "defaultValue": {
+        "value": "450"
+      },
+      "description": "Default monthly carbon budget target."
+    },
+    "enable_ai_recommendations": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Controls AI recommendation surfaces."
+    }
+  }
+}

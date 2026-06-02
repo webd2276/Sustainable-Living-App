@@ -1,4 +1,4 @@
-package com.example.sustainable_living_app
+package com.mycompany.sustainablelivingguide
 
 import io.flutter.embedding.android.FlutterActivity
 

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "624949011845",
+    "project_id": "eco-pulse-zt89kv",
+    "storage_bucket": "eco-pulse-zt89kv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624949011845:android:ef58be5d4a8c9c50bc10ec",
+        "android_client_info": {
+          "package_name": "com.mycompany.sustainablelivingguide"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "624949011845-li1bstf4l95cl4f0a6qn0dunoh2rg0m0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.sustainablelivingguide",
+            "certificate_hash": "97f9e17357d569858a2481381aeb7e4c917ed2a6"
+          }
+        },
+        {
+          "client_id": "624949011845-sa1o389hci2g5epbr5b08mt92iou19hk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK3KLGc70BS7CepnkVk-LPA7UlOWytB_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "624949011845-sa1o389hci2g5epbr5b08mt92iou19hk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "624949011845-ggna5b49bu8bafpfhm6lrg9aqe1th7jb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.sustainablelivingguide"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
